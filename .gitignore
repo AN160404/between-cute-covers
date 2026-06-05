@@ -1,0 +1,14 @@
+# Python
+backend/venv/
+
+# Next
+frontend/.next/
+frontend/node_modules/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
